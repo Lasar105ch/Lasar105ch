@@ -20,8 +20,8 @@
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Lazar /  Lena",
-    "subtitle": "I develop android custom roms/firmware. Meow :p",
+    "name": "Lazar",
+    "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
     "avatarShape": "soft",
     "chips": [
@@ -136,6 +136,12 @@
   },
   "buttons": {
     "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://lasar105ch.github.io/lazartech/",
+        "style": "filled"
+      },
       {
         "icon": "book_2",
         "label": "All repositories",
