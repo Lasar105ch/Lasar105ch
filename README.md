@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Lasar105ch/WinRAR-Crack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-winrar-crack-dark.svg"><img src="assets/project-winrar-crack-light.svg" width="49%" alt="WinRAR-Crack"></picture></a>&nbsp;<a href="https://github.com/Lasar105ch/S21-5G-o1s-Orange-Fox-Recovery-R11"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-s21-5g-o1s-orange-fox-recovery-r11-dark.svg"><img src="assets/project-s21-5g-o1s-orange-fox-recovery-r11-light.svg" width="49%" alt="S21-5G-o1s-Orange-Fox-Recovery-R11"></picture></a>
+<a href="https://github.com/Lasar105ch/S21-5G-o1s-Orange-Fox-Recovery-R11"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-s21-5g-o1s-orange-fox-recovery-r11-dark.svg"><img src="assets/project-s21-5g-o1s-orange-fox-recovery-r11-light.svg" width="49%" alt="S21-5G-o1s-Orange-Fox-Recovery-R11"></picture></a>&nbsp;<a href="https://github.com/Lasar105ch/EternalKernel-xuanyuan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-eternalkernel-xuanyuan-dark.svg"><img src="assets/project-eternalkernel-xuanyuan-light.svg" width="49%" alt="EternalKernel-xuanyuan"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
