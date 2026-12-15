@@ -1,8 +1,8 @@
 {
- "key": "c326a04f",
+ "key": "c3ed7ef1",
  "stars": 0,
- "contributions": 41,
- "repos": 9,
+ "contributions": 39,
+ "repos": 8,
  "followers": 2,
  "languages": [
   [
@@ -153,15 +153,6 @@
  ],
  "all": [
   {
-   "name": "tahoe-recovery",
-   "url": "https://github.com/Lasar105ch/tahoe-recovery",
-   "text": "A workflow file that downloads macOS Tahoe recovery image",
-   "fork": true,
-   "stars": 1,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "hakios-xuanyuan",
    "url": "https://github.com/Lasar105ch/hakios-xuanyuan",
    "text": "iOS 26 (arm64e) on Xiaomi 15 Ultra / Snapdragon 8 Elite",
@@ -216,10 +207,10 @@
    "topics": []
   },
   {
-   "name": "WinRAR-Crack",
-   "url": "https://github.com/Lasar105ch/WinRAR-Crack",
-   "text": "Crack for winrar",
-   "fork": false,
+   "name": "tahoe-recovery",
+   "url": "https://github.com/Lasar105ch/tahoe-recovery",
+   "text": "A workflow file that downloads macOS Tahoe recovery image",
+   "fork": true,
    "stars": 0,
    "language": null,
    "topics": []
