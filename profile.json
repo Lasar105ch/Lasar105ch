@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "Lasar105ch",
-  "seed": "#CED2D4",
+  "seed": "#F49FF4",
   "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
@@ -20,18 +20,18 @@
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Lazar",
-    "subtitle": "I build interfaces and small useful tools.",
+    "name": "",
+    "subtitle": "Keep android open lowk",
     "typing": true,
-    "avatarShape": "soft",
+    "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Earth"
+        "label": "Serbia"
       },
       {
-        "icon": "code",
-        "label": "TypeScript · Python"
+        "icon": "adb",
+        "label": "professional xiaomi abuser"
       }
     ]
   },
@@ -40,11 +40,11 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer and designer"
+        "label": "Android Developer"
       },
       {
-        "icon": "code",
-        "label": "Mostly frontend"
+        "icon": "photo_camera",
+        "label": "Content Creator"
       },
       {
         "icon": "palette",
@@ -59,16 +59,8 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
-          },
-          {
-            "icon": "brand:react",
-            "label": "React"
-          },
-          {
-            "icon": "brand:python",
-            "label": "Python"
+            "icon": "brand:claudecode",
+            "label": "All 100%"
           }
         ]
       },
@@ -92,8 +84,11 @@
     ]
   },
   "projects": {
-    "source": "pinned",
-    "repos": [],
+    "source": "manual",
+    "repos": [
+      "hakios-xuanyuan",
+      "MuSilicium-Xuanyuan"
+    ],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -139,7 +134,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://lasar105ch.github.io/lazartech/",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
@@ -148,7 +143,6 @@
         "url": "",
         "style": "tonal"
       }
-    ],
-    "card": false
+    ]
   }
 }
