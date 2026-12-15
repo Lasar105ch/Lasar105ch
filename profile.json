@@ -20,18 +20,18 @@
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "",
-    "subtitle": "Keep android open lowk",
+    "name": "Lazar/lena",
+    "subtitle": "keep android open lowk plz  i need my spotify cracked and mc hacks",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "cookie",
     "chips": [
       {
         "icon": "location_on",
         "label": "Serbia"
       },
       {
-        "icon": "adb",
-        "label": "professional xiaomi abuser"
+        "icon": "brand:xiaomi",
+        "label": "Pro Xiaomi Abuse"
       }
     ]
   },
@@ -39,16 +39,16 @@
     "title": "About me",
     "items": [
       {
-        "icon": "person",
-        "label": "Android Developer"
+        "icon": "android",
+        "label": "Android Developer "
       },
       {
-        "icon": "photo_camera",
-        "label": "Content Creator"
+        "icon": "camera",
+        "label": "Content creator"
       },
       {
-        "icon": "palette",
-        "label": "Into Material Design"
+        "icon": "bomb",
+        "label": "Bomb"
       }
     ]
   },
@@ -59,8 +59,8 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:claudecode",
-            "label": "All 100%"
+            "icon": "brand:claude",
+            "label": "All 1000%"
           }
         ]
       },
@@ -78,6 +78,10 @@
           {
             "icon": "brand:githubactions",
             "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Tux"
           }
         ]
       }
@@ -114,35 +118,30 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "url": "https://t.me/lazartech02"
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/"
+        "url": "https://discord.gg/7VDNrzjYbU"
       },
       {
         "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://x.com/Lazartech0"
+      },
+      {
+        "icon": "brand:tiktok",
+        "url": "https://www.tiktok.com/@lazartech_"
+      },
+      {
+        "icon": "brand:xdadevelopers",
+        "url": "https://xdaforums.com/m/itsnotlazar.13027601/"
       }
     ],
-    "variant": "chip",
+    "variant": "icon",
     "fill": "tonal",
     "card": true
   },
   "buttons": {
-    "items": [
-      {
-        "icon": "language",
-        "label": "My website",
-        "url": "https://example.com",
-        "style": "filled"
-      },
-      {
-        "icon": "book_2",
-        "label": "All repositories",
-        "url": "",
-        "style": "tonal"
-      }
-    ]
+    "items": []
   }
 }
