@@ -20,18 +20,18 @@
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Lazar/lena",
-    "subtitle": "keep android open lowk plz  i need my spotify cracked and mc hacks",
+    "name": "Lazar",
+    "subtitle": "I port UEFI, kernels, and custom ROMs to flagship Android hardware.",
     "typing": true,
     "avatarShape": "cookie",
     "chips": [
       {
-        "icon": "location_on",
+        "icon": "globe_uk",
         "label": "Serbia"
       },
       {
-        "icon": "brand:xiaomi",
-        "label": "Pro Xiaomi Abuse"
+        "icon": "code",
+        "label": "Android · UEFI · XNU"
       }
     ]
   },
@@ -40,15 +40,15 @@
     "items": [
       {
         "icon": "android",
-        "label": "Android Developer "
+        "label": "Android & low-level developer"
       },
       {
-        "icon": "camera",
-        "label": "Content creator"
+        "icon": "code",
+        "label": "UEFI & XNU bring-up on Snapdragon 8 Elite (SM8750)"
       },
       {
-        "icon": "bomb",
-        "label": "Bomb"
+        "icon": "brand:xiaomi",
+        "label": "Custom ROM porting & hardware modding"
       }
     ]
   },
@@ -59,8 +59,16 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:claude",
-            "label": "All 1000%"
+            "icon": "brand:cplusplus",
+            "label": "C"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
           }
         ]
       },
@@ -72,16 +80,16 @@
             "label": "Git"
           },
           {
-            "icon": "brand:figma",
-            "label": "Figma"
+            "icon": "brand:archlinux",
+            "label": "Linux"
           },
           {
             "icon": "brand:githubactions",
             "label": "GitHub Actions"
           },
           {
-            "icon": "brand:linux",
-            "label": "Tux"
+            "icon": "brand:mariadb",
+            "label": "ADB/Fastboot / EDK2"
           }
         ]
       }
@@ -106,7 +114,7 @@
     "calendar": "Last 21 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
-    "showLanguages": true
+    "showLanguages": false
   },
   "streak": {
     "title": "Streak",
@@ -125,16 +133,12 @@
         "url": "https://discord.gg/7VDNrzjYbU"
       },
       {
-        "icon": "brand:x",
-        "url": "https://x.com/Lazartech0"
+        "icon": "brand:youtube",
+        "url": "https://www.youtube.com/@LazarTeh"
       },
       {
         "icon": "brand:tiktok",
         "url": "https://www.tiktok.com/@lazartech_"
-      },
-      {
-        "icon": "brand:xdadevelopers",
-        "url": "https://xdaforums.com/m/itsnotlazar.13027601/"
       }
     ],
     "variant": "icon",
@@ -142,6 +146,14 @@
     "card": true
   },
   "buttons": {
-    "items": []
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ],
+    "card": false
   }
 }
