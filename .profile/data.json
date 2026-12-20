@@ -1,7 +1,7 @@
 {
- "key": "c366e600",
+ "key": "5d902834",
  "stars": 0,
- "contributions": 56,
+ "contributions": 60,
  "repos": 8,
  "followers": 2,
  "languages": [
@@ -107,7 +107,7 @@
   ],
   [
    {
-    "c": 7,
+    "c": 11,
     "day": 20,
     "today": true
    },
@@ -125,21 +125,21 @@
  },
  "pins": [
   {
-   "name": "S21-5G-o1s-Orange-Fox-Recovery-R11",
-   "url": "https://github.com/Lasar105ch/S21-5G-o1s-Orange-Fox-Recovery-R11",
-   "text": "Archived zip of OrangeFox Recovery for the Samsung Galaxy S21 5G (o1s)!",
+   "name": "hakios-xuanyuan",
+   "url": "https://github.com/Lasar105ch/hakios-xuanyuan",
+   "text": "iOS 26 (arm64e) on Xiaomi 15 Ultra / Snapdragon 8 Elite",
    "fork": false,
    "stars": 0,
    "language": null,
    "topics": []
   },
   {
-   "name": "EternalKernel-xuanyuan",
-   "url": "https://github.com/Lasar105ch/EternalKernel-xuanyuan",
-   "text": "",
+   "name": "MuSilicium-Xuanyuan",
+   "url": "https://github.com/Lasar105ch/MuSilicium-Xuanyuan",
+   "text": "UEFI Port for the Xiaomi 15 Ultra (Xuanyuan)",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "BitBake",
    "topics": []
   }
  ],
