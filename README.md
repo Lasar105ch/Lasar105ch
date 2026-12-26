@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Lasar105ch/hakios-xuanyuan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hakios-xuanyuan-dark.svg"><img src="assets/project-hakios-xuanyuan-light.svg" width="49%" alt="hakios-xuanyuan"></picture></a>&nbsp;<a href="https://github.com/Lasar105ch/MuSilicium-Xuanyuan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-musilicium-xuanyuan-dark.svg"><img src="assets/project-musilicium-xuanyuan-light.svg" width="49%" alt="MuSilicium-Xuanyuan"></picture></a>
+<a href="https://github.com/Lasar105ch/MuSilicium-Xuanyuan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-musilicium-xuanyuan-dark.svg"><img src="assets/project-musilicium-xuanyuan-light.svg" width="49%" alt="MuSilicium-Xuanyuan"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

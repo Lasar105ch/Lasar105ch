@@ -1,13 +1,17 @@
 {
- "key": "b9ffeac5",
+ "key": "69abf341",
  "stars": 0,
- "contributions": 60,
- "repos": 8,
+ "contributions": 66,
+ "repos": 9,
  "followers": 2,
  "languages": [
   [
    "HTML",
    5032151
+  ],
+  [
+   "Kotlin",
+   41002
   ],
   [
    "BitBake",
@@ -70,7 +74,7 @@
   ],
   [
    {
-    "c": 2,
+    "c": 0,
     "day": 13,
     "today": false
    },
@@ -85,7 +89,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 3,
     "day": 16,
     "today": false
    },
@@ -137,26 +141,17 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 9,
     "day": 26,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [
-  {
-   "name": "hakios-xuanyuan",
-   "url": "https://github.com/Lasar105ch/hakios-xuanyuan",
-   "text": "iOS 26 (arm64e) on Xiaomi 15 Ultra / Snapdragon 8 Elite",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
   {
    "name": "MuSilicium-Xuanyuan",
    "url": "https://github.com/Lasar105ch/MuSilicium-Xuanyuan",
@@ -165,16 +160,52 @@
    "stars": 0,
    "language": "BitBake",
    "topics": []
+  },
+  {
+   "name": "Lantern",
+   "url": "https://github.com/Lasar105ch/Lantern",
+   "text": "Install APK's using Wireless Debugging, combat google locking apk's!",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "postmarketos-xiaomi-xuanyuan",
+   "url": "https://github.com/Lasar105ch/postmarketos-xiaomi-xuanyuan",
+   "text": "Experimental postmarketOS bring-up for the Xiaomi 15 Ultra (xuanyuan).",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "S21-5G-o1s-Orange-Fox-Recovery-R11",
+   "url": "https://github.com/Lasar105ch/S21-5G-o1s-Orange-Fox-Recovery-R11",
+   "text": "Archived zip of OrangeFox Recovery for the Samsung Galaxy S21 5G (o1s)!",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
   }
  ],
  "all": [
   {
-   "name": "hakios-xuanyuan",
-   "url": "https://github.com/Lasar105ch/hakios-xuanyuan",
-   "text": "iOS 26 (arm64e) on Xiaomi 15 Ultra / Snapdragon 8 Elite",
+   "name": "postmarketos-xiaomi-xuanyuan",
+   "url": "https://github.com/Lasar105ch/postmarketos-xiaomi-xuanyuan",
+   "text": "Experimental postmarketOS bring-up for the Xiaomi 15 Ultra (xuanyuan).",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Lantern",
+   "url": "https://github.com/Lasar105ch/Lantern",
+   "text": "Install APK's using Wireless Debugging, combat google locking apk's!",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
    "topics": []
   },
   {
