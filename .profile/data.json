@@ -1,37 +1,37 @@
 {
- "key": "86f53248",
+ "key": "9394362a",
  "stars": 0,
- "contributions": 97,
+ "contributions": 99,
  "repos": 11,
  "followers": 3,
  "languages": [
   [
+   "C",
+   77160885
+  ],
+  [
+   "C++",
+   7070680
+  ],
+  [
    "HTML",
-   5032151
-  ],
-  [
-   "Kotlin",
-   41002
-  ],
-  [
-   "BitBake",
-   17154
-  ],
-  [
-   "Pawn",
-   11239
+   5716480
   ],
   [
    "Python",
-   8097
+   2339340
   ],
   [
-   "C",
-   7132
+   "Roff",
+   1438730
   ],
   [
-   "DenizenScript",
-   2383
+   "Assembly",
+   789948
+  ],
+  [
+   "Objective-C",
+   346147
   ]
  ],
  "days": [
@@ -128,22 +128,26 @@
    {
     "c": 28,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
-  "longest": 2
+  "current": 3,
+  "longest": 3
  },
  "pins": [
   {
    "name": "MuSilicium-Xuanyuan",
    "url": "https://github.com/Lasar105ch/MuSilicium-Xuanyuan",
-   "text": "UEFI Port for the Xiaomi 15 Ultra (Xuanyuan)",
+   "text": "Project Mu UEFI Port for the Xiaomi 15 Ultra / Xuanyuan.",
    "fork": false,
    "stars": 0,
    "language": "BitBake",
@@ -182,16 +186,16 @@
    "text": "Hacki OS - iOS 26.6.2 from iPhone 17 Pro on the Xiaomi 15 Ultra (xuanyuan).",
    "fork": false,
    "stars": 0,
-   "language": "Objective-C",
+   "language": "C",
    "topics": []
   },
   {
-   "name": "xnu-uefi",
-   "url": "https://github.com/oosexgang/xnu-uefi",
-   "text": "",
+   "name": "S21-5G-o1s-Orange-Fox-Recovery-R11",
+   "url": "https://github.com/Lasar105ch/S21-5G-o1s-Orange-Fox-Recovery-R11",
+   "text": "Archived zip of OrangeFox Recovery for the Samsung Galaxy S21 5G (o1s)!",
    "fork": false,
-   "stars": 100,
-   "language": "C",
+   "stars": 0,
+   "language": null,
    "topics": []
   }
  ],
@@ -202,7 +206,7 @@
    "text": "Hacki OS - iOS 26.6.2 from iPhone 17 Pro on the Xiaomi 15 Ultra (xuanyuan).",
    "fork": false,
    "stars": 0,
-   "language": "Objective-C",
+   "language": "C",
    "topics": []
   },
   {
@@ -235,7 +239,7 @@
   {
    "name": "MuSilicium-Xuanyuan",
    "url": "https://github.com/Lasar105ch/MuSilicium-Xuanyuan",
-   "text": "UEFI Port for the Xiaomi 15 Ultra (Xuanyuan)",
+   "text": "Project Mu UEFI Port for the Xiaomi 15 Ultra / Xuanyuan.",
    "fork": false,
    "stars": 0,
    "language": "BitBake",
