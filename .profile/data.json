@@ -1,37 +1,37 @@
 {
- "key": "ab9bd3f1",
- "stars": 1,
- "contributions": 106,
- "repos": 13,
+ "key": "4ded87a3",
+ "stars": 6,
+ "contributions": 108,
+ "repos": 14,
  "followers": 3,
  "languages": [
   [
    "C",
-   77160885
+   156800707
   ],
   [
    "C++",
-   7077724
+   14149092
   ],
   [
    "HTML",
-   5716480
+   6400809
   ],
   [
    "Python",
-   2359541
+   5804170
   ],
   [
    "Roff",
-   1438730
-  ],
-  [
-   "Assembly",
-   789948
+   2877460
   ],
   [
    "Objective-C",
-   346147
+   1589432
+  ],
+  [
+   "Assembly",
+   1580994
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 1,
     "today": true
    },
@@ -144,8 +144,8 @@
   ]
  ],
  "streak": {
-  "current": 3,
-  "longest": 3
+  "current": 4,
+  "longest": 4
  },
  "pins": [
   {
@@ -189,7 +189,7 @@
    "url": "https://github.com/Lasar105ch/hakios-xuanyuan",
    "text": "Hacki OS - iOS 26.6.2 from iPhone 17 Pro on the Xiaomi 15 Ultra (xuanyuan).",
    "fork": false,
-   "stars": 1,
+   "stars": 6,
    "language": "C",
    "topics": []
   },
@@ -209,7 +209,16 @@
    "url": "https://github.com/Lasar105ch/hakios-xuanyuan",
    "text": "Hacki OS - iOS 26.6.2 from iPhone 17 Pro on the Xiaomi 15 Ultra (xuanyuan).",
    "fork": false,
-   "stars": 1,
+   "stars": 6,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "ios26-xuanyuan-kernel",
+   "url": "https://github.com/Lasar105ch/ios26-xuanyuan-kernel",
+   "text": "iOS 26 kernel and build source for the Xiaomi 15 Ultra (Xuanyuan), including device-specific changes and reproducible build documentation.",
+   "fork": false,
+   "stars": 0,
    "language": "C",
    "topics": []
   },
